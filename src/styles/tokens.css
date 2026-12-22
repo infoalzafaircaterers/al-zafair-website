@@ -1,0 +1,55 @@
+/* ==========================================================================
+   Al Zafair Event Designers & Outdoor Caterers — Design System Tokens
+   ========================================================================== */
+
+:root {
+  /* Color Palette — Warm Ivory, Deep Charcoal, Muted Gold */
+  --color-bg-ivory: #FAF8F5;
+  --color-bg-linen: #F3EFE8;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-dark: #1C1B19;
+
+  --color-text-primary: #1E1D1B;
+  --color-text-secondary: #5C5852;
+  --color-text-muted: #847F77;
+  --color-text-on-dark: #FAF8F5;
+
+  --color-gold: #A6894D;
+  --color-gold-hover: #8E733C;
+  --color-gold-soft: rgba(166, 137, 77, 0.14);
+
+  --color-border: #E5DFD5;
+  --color-border-strong: #D4CCC0;
+
+  --color-success: #2F6B48;
+  --color-error: #9E3B33;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Type Scale — Editorial & Restrained */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.375rem;     /* 22px */
+  --text-2xl: 1.875rem;    /* 30px */
+  --text-3xl: 2.5rem;      /* 40px */
+  --text-4xl: clamp(2.25rem, 4.2vw, 3.375rem); /* 36px - 54px */
+
+  /* Spacing & Layout */
+  --container-max: 1180px;
+  --container-pad: clamp(1.25rem, 4vw, 3rem);
+  --section-space: clamp(4.5rem, 8vw, 7.5rem);
+
+  /* Radii & Shadows */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --shadow-subtle: 0 8px 30px rgba(30, 29, 27, 0.04);
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 200ms;
+  --duration-base: 350ms;
+}
