@@ -154,6 +154,26 @@ function initEnquiryForm() {
   });
 }
 
+function initReviewsCarousel() {
+  const track = document.getElementById('reviews-track');
+  const prevBtn = document.getElementById('reviews-prev');
+  const nextBtn = document.getElementById('reviews-next');
+  if (!track || !prevBtn || !nextBtn) return;
+
+  const getStep = () => {
+    const firstCard = track.querySelector('.review-card');
+    return firstCard ? firstCard.getBoundingClientRect().width + 24 : 360;
+  };
+
+  prevBtn.addEventListener('click', () => {
+    track.scrollBy({ left: -getStep(), behavior: 'smooth' });
+  });
+
+  nextBtn.addEventListener('click', () => {
+    track.scrollBy({ left: getStep(), behavior: 'smooth' });
+  });
+}
+
 function initFooterYear() {
   const yearEl = document.getElementById('current-year');
   if (yearEl) {
@@ -164,6 +184,7 @@ function initFooterYear() {
 document.addEventListener('DOMContentLoaded', () => {
   initMobileNav();
   initGalleryFilter();
+  initReviewsCarousel();
   initEnquiryForm();
   initFooterYear();
 });
